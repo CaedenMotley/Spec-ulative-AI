@@ -15,6 +15,7 @@ The project studies whether a compact model can move beyond library lookup: it h
 | Output | Top-1/top-5 exact formula matches, validity, elemental error, and novel-formula accuracy |
 
 The repository is intentionally notebook-first: the complete pipeline and experiments are in `Spec_ulative_v5_Final.ipynb`. `FINAL_RESULTS.csv` contains the exported experiment results.
+The project also maintains a [Google Drive folder](https://drive.google.com/drive/folders/1vxjte2tuFJXsqhyo5GsxDfVTnlofnr_T?usp=sharing) containing data, model weights, and related artifacts.
 
 ## Problem statement
 
@@ -258,7 +259,6 @@ The default Google Drive location is:
 /content/drive/MyDrive/spec_ulative
 ```
 
-The project also maintains a [Google Drive folder](https://drive.google.com/drive/folders/1vxjte2tuFJXsqhyo5GsxDfVTnlofnr_T?usp=sharing) containing data, model weights, and related artifacts.
 
 ## Limitations
 
